@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 427" width="960" height="427" font-family="Segoe UI,Arial,sans-serif"><title>Operation Mirror research history</title>
+<rect x="0" y="0" width="960" height="427" rx="16" fill="#0a1527"/>
+<rect x="48" y="55" width="3" height="300" rx="6" fill="#436485"/>
+<circle cx="49" cy="55" r="9" fill="#82c6ff" stroke="#82c6ff" stroke-width="3"/><text x="82" y="61" font-size="20" fill="#82c6ff" font-weight="700" text-anchor="start">Foundation</text>
+<text x="240" y="61" font-size="24" fill="#f4f8ff" font-weight="600" text-anchor="start">A working offline assistant</text>
+<text x="240" y="93" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Local conversations and documents became available on one computer.</text>
+<circle cx="49" cy="155" r="9" fill="#82c6ff" stroke="#82c6ff" stroke-width="3"/><text x="82" y="161" font-size="20" fill="#82c6ff" font-weight="700" text-anchor="start">Quarter 1</text>
+<text x="240" y="161" font-size="24" fill="#f4f8ff" font-weight="600" text-anchor="start">Better access left some problems unsolved.</text>
+<text x="240" y="193" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Mirror could find relevant material and still misinterpret it.</text>
+<circle cx="49" cy="255" r="9" fill="#82c6ff" stroke="#82c6ff" stroke-width="3"/><text x="82" y="261" font-size="20" fill="#82c6ff" font-weight="700" text-anchor="start">Quarter 2</text>
+<text x="240" y="261" font-size="24" fill="#f4f8ff" font-weight="600" text-anchor="start">Correct answers exposed gaps in reasoning.</text>
+<text x="240" y="293" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Limited gains led Jayson to pause reasoning development.</text>
+<circle cx="49" cy="355" r="9" fill="#0a1527" stroke="#64dfc8" stroke-width="3"/><text x="82" y="361" font-size="20" fill="#64dfc8" font-weight="700" text-anchor="start">Outlook</text>
+<text x="240" y="361" font-size="24" fill="#f4f8ff" font-weight="600" text-anchor="start">Can knowledge outlast a model?</text>
+<text x="240" y="393" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Durable learning across generations of models remains an ambition.</text>
+</svg>

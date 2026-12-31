@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 570" width="960" height="570" font-family="Segoe UI,Arial,sans-serif"><title>Research leadership and AI-assisted workstreams</title>
+<rect x="0" y="0" width="960" height="570" rx="16" fill="#0a1527"/>
+<text x="32" y="43" font-size="18" fill="#82c6ff" font-weight="700" text-anchor="start">HUMAN DIRECTION</text>
+<text x="32" y="90" font-size="34" fill="#f4f8ff" font-weight="700" text-anchor="start">Jayson Flores-Pagan</text>
+<text x="32" y="127" font-size="21" fill="#bed1e8" font-weight="400" text-anchor="start">Founder · Project Director</text>
+<text x="32" y="158" font-size="20" fill="#bed1e8" font-weight="400" text-anchor="start">Conceptual Architect · Experimental Evaluator</text>
+<rect x="550" y="29" width="380" height="136" rx="10" fill="#152e49"/>
+<text x="572" y="62" font-size="17" fill="#64dfc8" font-weight="700" text-anchor="start">PRINCIPAL AI ADVISOR</text>
+<text x="572" y="101" font-size="25" fill="#f4f8ff" font-weight="600" text-anchor="start">Project Coordinate (Dot)</text>
+<text x="572" y="136" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Independent review and oversight</text>
+<rect x="408" y="80" width="142" height="2" rx="6" fill="#82c6ff"/>
+<rect x="54" y="181" width="2" height="342" rx="6" fill="#436485"/>
+<rect x="29" y="201" width="475" height="32" rx="6" fill="#0a1527"/>
+<text x="32" y="225" font-size="18" fill="#82c6ff" font-weight="700" text-anchor="start">AI-ASSISTED WORKSTREAMS</text>
+<rect x="54" y="269" width="28" height="2" rx="6" fill="#436485"/>
+<rect x="49" y="265" width="11" height="11" rx="6" fill="#82c6ff"/>
+<text x="102" y="277" font-size="21" fill="#f4f8ff" font-weight="600" text-anchor="start">Main Homebase</text>
+<text x="434" y="277" font-size="20" fill="#bed1e8" font-weight="400" text-anchor="start">Strategy and architectural planning</text>
+<rect x="54" y="332" width="28" height="2" rx="6" fill="#436485"/>
+<rect x="49" y="328" width="11" height="11" rx="6" fill="#82c6ff"/>
+<text x="102" y="340" font-size="21" fill="#f4f8ff" font-weight="600" text-anchor="start">Research Homebase</text>
+<text x="434" y="340" font-size="20" fill="#bed1e8" font-weight="400" text-anchor="start">Scientific investigation and evidence assessment</text>
+<rect x="54" y="395" width="28" height="2" rx="6" fill="#436485"/>
+<rect x="49" y="391" width="11" height="11" rx="6" fill="#82c6ff"/>
+<text x="102" y="403" font-size="21" fill="#f4f8ff" font-weight="600" text-anchor="start">Homebase Neuro</text>
+<text x="434" y="403" font-size="20" fill="#ffce85" font-weight="400" text-anchor="start">Theoretical research · Development suspended</text>
+<rect x="54" y="458" width="28" height="2" rx="6" fill="#436485"/>
+<rect x="49" y="454" width="11" height="11" rx="6" fill="#82c6ff"/>
+<text x="102" y="466" font-size="21" fill="#f4f8ff" font-weight="600" text-anchor="start">Documentation Homebase</text>
+<text x="434" y="466" font-size="20" fill="#bed1e8" font-weight="400" text-anchor="start">Research history and institutional knowledge</text>
+<rect x="54" y="521" width="28" height="2" rx="6" fill="#436485"/>
+<rect x="49" y="517" width="11" height="11" rx="6" fill="#82c6ff"/>
+<text x="102" y="529" font-size="21" fill="#f4f8ff" font-weight="600" text-anchor="start">Codex</text>
+<text x="434" y="529" font-size="20" fill="#bed1e8" font-weight="400" text-anchor="start">Engineering and experimental execution</text>
+</svg>

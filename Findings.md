@@ -23,6 +23,10 @@ The 40 attempts per comparison repeated 10 questions. Both additional unaided su
 
 A separate check found that the experimental model matched all 32 expected answers yet omitted 10 requested explanations. The original matched 30 and supplied every explanation.
 
+## When a correct answer lacks support
+
+![Phase 15 fully supported answers, Medium 12 of 16 and High 13 of 16](assets/reasoning.svg)
+
 [Quarter 2](Quarter-2.md) returns to the gap between reaching a conclusion and explaining it.
 
 ---

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 546" width="960" height="546" font-family="Segoe UI,Arial,sans-serif"><title>Research highlights from three separate internal comparisons</title>
+<rect x="0" y="0" width="960" height="546" rx="16" fill="#0a1527"/>
+<text x="32" y="84" font-size="56" fill="#64dfc8" font-weight="700" text-anchor="start">95%</text>
+<text x="34" y="117" font-size="20" fill="#bed1e8" font-weight="600" text-anchor="start">Handbook success</text>
+<text x="264" y="39" font-size="23" fill="#f4f8ff" font-weight="600" text-anchor="start">Successful attempts</text>
+<text x="264" y="76" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Complete handbook</text>
+<rect x="465" y="61" width="330" height="15" rx="6" fill="#223854"/>
+<rect x="465" y="61" width="313.5" height="15" rx="6" fill="#64dfc8"/>
+<text x="920" y="76" font-size="20" fill="#f4f8ff" font-weight="600" text-anchor="end">38 / 40</text>
+<text x="264" y="111" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Library selection</text>
+<rect x="465" y="96" width="330" height="15" rx="6" fill="#223854"/>
+<rect x="465" y="96" width="123.75" height="15" rx="6" fill="#8ba5c2"/>
+<text x="920" y="111" font-size="20" fill="#f4f8ff" font-weight="600" text-anchor="end">15 / 40</text>
+<text x="264" y="151" font-size="18" fill="#bed1e8" font-weight="400" text-anchor="start">Ten questions repeated. Durable learning remains unproven.</text>
+<rect x="28" y="182" width="904" height="1" rx="0" fill="#436485"/>
+<text x="32" y="266" font-size="56" fill="#82c6ff" font-weight="700" text-anchor="start">5.5×</text>
+<text x="34" y="299" font-size="20" fill="#bed1e8" font-weight="600" text-anchor="start">Token use</text>
+<text x="264" y="221" font-size="23" fill="#f4f8ff" font-weight="600" text-anchor="start">Generated tokens including retries</text>
+<text x="264" y="258" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">High</text>
+<rect x="465" y="243" width="330" height="15" rx="6" fill="#223854"/>
+<rect x="465" y="243" width="330" height="15" rx="6" fill="#82c6ff"/>
+<text x="920" y="258" font-size="20" fill="#f4f8ff" font-weight="600" text-anchor="end">63,378</text>
+<text x="264" y="293" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Medium</text>
+<rect x="465" y="278" width="330" height="15" rx="6" fill="#223854"/>
+<rect x="465" y="278" width="60.07668276057938" height="15" rx="6" fill="#8ba5c2"/>
+<text x="920" y="293" font-size="20" fill="#f4f8ff" font-weight="600" text-anchor="end">11,538</text>
+<text x="264" y="333" font-size="18" fill="#bed1e8" font-weight="400" text-anchor="start">One additional fully supported answer across 16 problems.</text>
+<rect x="28" y="364" width="904" height="1" rx="0" fill="#436485"/>
+<text x="32" y="448" font-size="56" fill="#ffce85" font-weight="700" text-anchor="start">8.6×</text>
+<text x="34" y="481" font-size="20" fill="#bed1e8" font-weight="600" text-anchor="start">Execution speed</text>
+<text x="264" y="403" font-size="23" fill="#f4f8ff" font-weight="600" text-anchor="start">Total time across two sequences</text>
+<text x="264" y="440" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Reference</text>
+<rect x="465" y="425" width="330" height="15" rx="6" fill="#223854"/>
+<rect x="465" y="425" width="330" height="15" rx="6" fill="#ffce85"/>
+<text x="920" y="440" font-size="20" fill="#f4f8ff" font-weight="600" text-anchor="end">45.12 s</text>
+<text x="264" y="475" font-size="19" fill="#bed1e8" font-weight="400" text-anchor="start">Experimental</text>
+<rect x="465" y="460" width="330" height="15" rx="6" fill="#223854"/>
+<rect x="465" y="460" width="38.47074468085106" height="15" rx="6" fill="#8ba5c2"/>
+<text x="920" y="475" font-size="20" fill="#f4f8ff" font-weight="600" text-anchor="end">5.26 s</text>
+<text x="264" y="515" font-size="18" fill="#bed1e8" font-weight="400" text-anchor="start">Equivalent results. Excludes preparation and startup.</text>
+</svg>
