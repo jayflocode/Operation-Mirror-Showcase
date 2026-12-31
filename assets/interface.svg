@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 306" width="820" height="306" role="img"><title>Illustrative conversation with a local reference</title>
+<rect width="820" height="306" fill="#102936" rx="18"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#f8fafb">
+<circle cx="38" cy="36" r="6" fill="#5de2c1"/><text x="56" y="42" font-size="17" fill="#a5f1dc">LOCAL CHAT</text>
+<text x="788" y="42" text-anchor="end" font-size="17" fill="#bad2dc">Illustrative example</text>
+<rect x="192" y="67" width="596" height="57" rx="16" fill="#265267"/>
+<text x="215" y="103">Does my garden guide say to water every day?</text>
+<text x="32" y="171" fill="#5de2c1" font-weight="700">Mirror</text>
+<text x="32" y="206">It says to check the soil daily and water only if the surface is dry.</text>
+<rect x="32" y="232" width="404" height="45" rx="9" fill="#183f4a"/>
+<text x="48" y="261" font-size="18" fill="#b7ede3">Local reference  /  Garden guide · Seedlings</text></g></svg>
