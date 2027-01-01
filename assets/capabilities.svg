@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" width="960" height="402" role="img" font-family="Segoe UI,Arial,sans-serif">
+<title>Three connected capabilities on one offline workstation</title>
+<rect width="960" height="402" rx="16" fill="#0a1527"/>
+<path d="M480 76 L211 315 H749 Z" fill="none" stroke="#5685b6" stroke-width="2"/>
+<g fill="#142c48" stroke="#41678d" stroke-width="1.5">
+<rect x="284" y="28" width="392" height="96" rx="14"/>
+<rect x="22" y="268" width="378" height="104" rx="14"/>
+<rect x="560" y="268" width="378" height="104" rx="14"/>
+</g>
+<g text-anchor="middle">
+<g font-size="25" font-weight="700" fill="#89cfff">
+<text x="480" y="69">User interaction</text>
+<text x="211" y="310">Local intelligence</text>
+<text x="749" y="310">Persistent knowledge</text>
+</g>
+<g font-size="20" fill="#e4eeff">
+<text x="480" y="100">Questions and follow-ups</text>
+<text x="211" y="344">Explanations and calculations</text>
+<text x="749" y="344">Documents and saved discussions</text>
+</g>
+<text x="480" y="212" font-size="23" fill="#64dfc8" font-weight="700">One workstation</text>
+<text x="480" y="242" font-size="19" fill="#bed1e8">Offline use</text>
+</g>
+</svg>
